@@ -1,16 +1,17 @@
 {
-  "version": "4.1.3",
-  "version_code": 4130,
+  "version": "4.1.4",
+  "version_code": 4140,
   "codename": "ziyi",
   "date": "2026-12-15",
-  "filename": "KampusOS_TWRP_v4.1.3_AutoOTA.zip",
-  "url": "https://github.com/ag5666035-pixel/Hyper-KampusOS/releases/download/v4.1.3/KampusOS_TWRP_v4.1.3_AutoOTA.zip",
-  "size": 660011413,
-  "sha256": "8df89605ea1cebcadbf1996e0f89c1fc2f4cf74cbc2c046b210fc5f6a34d5b2d",
+  "filename": "KampusOS_TWRP_v4.1.4_AutoOTA.zip",
+  "url": "https://github.com/ag5666035-pixel/Hyper-KampusOS/releases/download/v4.1.4/KampusOS_TWRP_v4.1.4_AutoOTA.zip",
+  "size": 660019789,
+  "sha256": "d476a3ae9b3a4643ea52d4cd02462cb5562f81090e2b7d204be48e781d8c14d9",
   "install_type": "twrp_auto_ota",
   "changelog": [
-    "ИСПРАВЛЕНО ПЕРЕКЛЮЧЕНИЕ 60 Гц ↔ 120 Гц В НАСТРОЙКАХ: сброшена жёсткая блокировка min_refresh_rate=120, теперь выбор 60 Гц и 120 Гц работает свободно и сохраняется после перезагрузки!",
-    "Защита от бага 0 Гц: если persist.vendor.dfps.level=0, система автоматически восстанавливает 120 Гц",
-    "Kampus Game Turbo 120 FPS: добавление всех приложений (пользовательских и системных) с галочками, плавающий HUD и 6 режимов CPU/GPU"
+    "ПОЛНОСТЬЮ ИСПРАВЛЕН ЭКРАН ЧАСТОТЫ ОБНОВЛЕНИЯ В НАСТРОЙКАХ: сломанный макет порта Xiaomi 17 (где 120 Гц уезжали под статус-бар) заменён на чистый экран с ровным расположением карточек!",
+    "3 кликабельных режима ниже заголовка: «Максимум 120 Гц», «Постоянные 120 Гц LOCK (Игровой)» и «По умолчанию 60 Гц» + живой индикатор реальной герцовки экрана",
+    "Мгновенное переключение 60 Гц ↔ 120 Гц с синхронизацией persist.vendor.dfps.level через init",
+    "Сохранено всё из v4.1.3: Kampus Game Turbo 120 FPS (все приложения + галочки + плавающий HUD + 6 режимов CPU/GPU) и IslandRecorder 120 FPS"
   ]
 }
