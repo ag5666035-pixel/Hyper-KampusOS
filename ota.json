@@ -6,15 +6,15 @@
   "version_code": 4009,
   "build_date": "2026-12-15",
   "ota_type": "twrp",
-  "size": 659102964,
-  "sha256": "72d71e5260be7317d9ffd3ca9af701a53078f65c18972bb1c76e5494ba49912a",
+  "size": 659110803,
+  "sha256": "58cc3735ccef1ce396dc15d74f7e48284ffc053dc66bff52a70dbee417749426",
   "url": "https://github.com/ag5666035-pixel/Hyper-KampusOS/releases/download/v4.0.9/KampusOS_TWRP_v4.0.9_AutoOTA.zip",
   "twrp_url": "https://github.com/ag5666035-pixel/Hyper-KampusOS/releases/download/v4.0.9/KampusOS_TWRP_v4.0.9_AutoOTA.zip",
-  "twrp_sha256": "72d71e5260be7317d9ffd3ca9af701a53078f65c18972bb1c76e5494ba49912a",
-  "twrp_size": 659102964,
+  "twrp_sha256": "58cc3735ccef1ce396dc15d74f7e48284ffc053dc66bff52a70dbee417749426",
+  "twrp_size": 659110803,
   "payload_offset": 0,
   "payload_size": 0,
   "payload_headers": [],
-  "changelog_ru": "• Удалена старая запись экрана и вшит новый IslandRecorder 120 FPS (HyperOS Super Island, Android 17)\n• В Kampus Turbo теперь 6 режимов: MAX 120 FPS (полный разгон всех ядер 1804/2361/2400 МГц + GPU 825 МГц), Игровой Pro, Kampus Boost, Баланс, Холодный и Ультра-Батарея\n• Версия обновляется на 4.0.9 автоматически без повторных запросов",
-  "changelog_en": "• Replaced old Screen Recorder with built-in IslandRecorder 120 FPS (HyperOS Super Island)\n• Upgraded Kampus Turbo to 6 modes including MAX 120 FPS full CPU/GPU overclock lock\n• Tracks version 4.0.9 cleanly in system_ext"
+  "changelog_ru": "• Исправлен размер system_ext (теперь прошивается в TWRP без ошибки записи)\n• Старая запись экрана отключена, новый IslandRecorder_120fps.apk сохранён в папку Download (установка в 1 тап)\n• В Kampus Turbo 6 режимов + MAX 120 FPS (полный разгон 1804/2361/2400 МГц + GPU 825 МГц)",
+  "changelog_en": "• Fixed system_ext size overflow in TWRP\n• Old Screen Recorder disabled, IslandRecorder_120fps.apk saved to Download\n• 6-mode Kampus Turbo with MAX 120 FPS full CPU/GPU overclock"
 }
